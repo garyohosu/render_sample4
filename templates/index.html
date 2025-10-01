@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>フォーム入力 + CSS/JS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+    <h1>名前を入力してください</h1>
+    <form action="/greet" method="post">
+        <input type="text" name="name" id="nameInput" placeholder="名前を入力">
+        <button type="submit">送信</button>
+    </form>
+    <p id="preview"></p>
+</body>
+</html>
+
